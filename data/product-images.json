@@ -12334,5 +12334,37 @@
     "upc": "713034045335",
     "fetchedAt": "2026-11-26T17:31:10.096Z",
     "status": "pending"
+  },
+  "FQ9C572XG3S74": {
+    "imageUrl": "https://cdn.thetab.com/wp-content/uploads/2025/05/12085811/Untitled-design-2025-05-12T085424.126-940x480.png",
+    "source": "google_upc",
+    "name": "Car 723w Jensen Dual Din Radio Wireless Car Play",
+    "upc": "827204119860",
+    "fetchedAt": "2026-12-09T22:00:51.782Z",
+    "status": "pending"
+  },
+  "GC5D80AGWQ25T": {
+    "imageUrl": "https://static1.srcdn.com/wordpress/wp-content/uploads/2024/08/ryan-seacrest-at-the-27th-annual-ucla-jonsson-cancer-centre-foundation-s-taste-for-a-cure-event.jpg",
+    "source": "google_upc",
+    "name": "Audiopipe 3 Position Anl  Fused Distribution Block ( AFB-34040 )",
+    "upc": "784644774113",
+    "fetchedAt": "2026-12-09T22:00:56.105Z",
+    "status": "pending"
+  },
+  "3D4KH0Y3H8MTJ": {
+    "imageUrl": "https://st3.depositphotos.com/7402484/35594/i/450/depositphotos_355940232-stock-photo-white-nosed-coati-nasua-narica.jpg",
+    "source": "google_upc",
+    "name": "51KSC6904 KICKER 6X9 Speakers",
+    "upc": "713034045304",
+    "fetchedAt": "2026-12-09T22:01:00.447Z",
+    "status": "pending"
+  },
+  "ASSVW6B1ASX20": {
+    "imageUrl": "https://cdn.mediawpaccore.net/wp-content/uploads/2025/09/19092639/Turismo-en-Cuba-2025-scaled.jpg",
+    "source": "google_upc",
+    "name": "KSS650 6.5 INCH COMPONENT SPEAKERS ( Kicker )",
+    "upc": "713034045335",
+    "fetchedAt": "2026-12-09T22:01:04.679Z",
+    "status": "pending"
   }
 }
