@@ -12366,5 +12366,13 @@
     "upc": "713034045335",
     "fetchedAt": "2026-12-09T22:01:04.679Z",
     "status": "pending"
+  },
+  "AT6S9AEVRA3QY": {
+    "imageUrl": null,
+    "source": "skipped",
+    "name": "COMPUSTAR 930S 1 WAY REMOTE START SYSTEM WITH BASIC INSTALLATION",
+    "upc": "840127710570",
+    "fetchedAt": "2026-12-15T03:09:14.539Z",
+    "status": "pending"
   }
 }
