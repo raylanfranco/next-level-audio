@@ -12374,5 +12374,13 @@
     "upc": "840127710570",
     "fetchedAt": "2026-12-15T03:09:14.539Z",
     "status": "pending"
+  },
+  "5HXZP4ZVQJF6W": {
+    "imageUrl": null,
+    "source": "skipped",
+    "name": "Compustart Gift Card Parts And Labor Included",
+    "upc": null,
+    "fetchedAt": "2026-12-22T14:47:13.392Z",
+    "status": "pending"
   }
 }
