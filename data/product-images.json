@@ -12382,5 +12382,13 @@
     "upc": null,
     "fetchedAt": "2026-12-22T14:47:13.392Z",
     "status": "pending"
+  },
+  "1J29ZZ5BCN8R0": {
+    "imageUrl": "https://www.planetcarsz.com/img/carros/2024/10/plymouth-sport-fury-blue-1965-001-20241006102242-1600x1067.jpg",
+    "source": "google_upc",
+    "name": "Scent Bomb Baby Powder",
+    "upc": "855765001386",
+    "fetchedAt": "2026-12-23T14:38:41.817Z",
+    "status": "pending"
   }
 }
