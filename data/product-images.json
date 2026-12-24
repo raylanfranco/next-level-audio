@@ -12390,5 +12390,21 @@
     "upc": "855765001386",
     "fetchedAt": "2026-12-23T14:38:41.817Z",
     "status": "pending"
+  },
+  "ET7Q16R6C2HPY": {
+    "imageUrl": "https://www.billboard.com/wp-content/uploads/2022/05/bandcamp-logo-2022-billboard-PRO-1260.jpg?w=942&h=623&crop=1",
+    "source": "google_upc",
+    "name": "KICKER 6X8 SPEAKER",
+    "upc": "713034058434",
+    "fetchedAt": "2026-12-24T14:38:23.544Z",
+    "status": "pending"
+  },
+  "8CVQ3V892DW2W": {
+    "imageUrl": "https://static.boredpanda.com/blog/wp-content/uploads/2026/12/funny-cute-pics-soft-cat-memes-part-4-fb.jpg",
+    "source": "google_images",
+    "name": "Compustar Gift Certificate 2014 Chevy Eqiunox Flip Key Remote Start Installed",
+    "upc": null,
+    "fetchedAt": "2026-12-24T14:38:27.946Z",
+    "status": "pending"
   }
 }
