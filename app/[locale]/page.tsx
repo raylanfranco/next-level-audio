@@ -145,7 +145,7 @@ export default async function Home() {
             </div>
           </AnimateOnScroll>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:items-start">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {/* EasyPay — text card */}
             <AnimateOnScroll animation="fade-up" delay={0} className="svc-card prod-card group flex flex-col">
               <a
@@ -169,27 +169,8 @@ export default async function Home() {
               </a>
             </AnimateOnScroll>
 
-            {/* Acima — image card (brand image kept in full color) */}
-            <AnimateOnScroll animation="fade-up" delay={0.15} className="svc-card prod-card group !p-0 overflow-hidden min-h-[20rem]">
-              <a
-                href="https://www.acima.com/apply"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block relative h-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric-red focus-visible:ring-offset-2 focus-visible:ring-offset-black"
-                aria-label="Acima Leasing — Shop without perfect credit. Apply now."
-              >
-                <div className="prod-shine z-[3]" aria-hidden="true" />
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/images/acima.jpg"
-                  alt="Acima Leasing — Shop without perfect credit. Apply now."
-                  className="w-full h-full object-cover"
-                />
-              </a>
-            </AnimateOnScroll>
-
             {/* Snap — text card */}
-            <AnimateOnScroll animation="fade-up" delay={0.3} className="svc-card prod-card group flex flex-col">
+            <AnimateOnScroll animation="fade-up" delay={0.15} className="svc-card prod-card group flex flex-col">
               <a
                 href="https://bk.snapfinance.com/origination?paramId=3w%2FEWVFzVGcQioSdKn1vuqdr2hNr3A1xiMt4CtG%2BqOWbOaA2mq1BYa2lEkK1hZ0tog9ZSjNG2GyQln5HQrzShOzYiaK%2FnFnEZXfXtyBXVEw%3D"
                 target="_blank"
@@ -197,7 +178,7 @@ export default async function Home() {
                 className="block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric-red focus-visible:ring-offset-2 focus-visible:ring-offset-black"
               >
                 <div className="prod-shine" aria-hidden="true" />
-                <div className="svc-card-number" aria-hidden="true">03</div>
+                <div className="svc-card-number" aria-hidden="true">02</div>
                 <div className="svc-card-content">
                   <h3 className="font-display text-4xl uppercase text-white leading-none mb-3">Snap</h3>
                   <p className="font-ui text-chrome-500 text-sm mb-6">{t('snapDesc')}</p>
